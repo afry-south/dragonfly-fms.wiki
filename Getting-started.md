@@ -37,13 +37,17 @@ Before using your Eclipse workspace, some recommended settings for it are provid
 
 #### Set auto-save when build and text encoding
 In the _Preferences_ menu, go to General->Workspace_
-modify accordingly: 
-![alt text](afconsult-south/dragonfly-fms/blob/master/wiki/images/workspace.png"General - Workspace")
+
+modify accordingly:
+ 
+![alt text](https://github.com/afconsult-south/dragonfly-fms/blob/master/wiki/images/workspace.png"General - Workspace")
 
 #### Editor Settings
 In the _Preferences_ menu, go to _General->Editors->Text Editors_.
-modify accordingly: 
-![alt text](afconsult-south/dragonfly-fms/blob/master/wiki/images/Texteditor settings.png"General - Editors - TextEditor")
+
+modify accordingly:
+ 
+![alt text](https://github.com/afconsult-south/dragonfly-fms/blob/master/wiki/images/Texteditor settings.png"General - Editors - TextEditor")
 
 #### Set code style formatter
 In the _Preferences_ menu, go to _C/C++-> Code Style->Formatter_. 
@@ -53,10 +57,12 @@ modify accordingly:
 
 #### Build console settings
 In the _Preferences_ menu, go to _C/C++->Build->Console_.
+
 modify accordingly: 
-![alt text](afconsult-south/dragonfly-fms/blob/master/wiki/images/console.png"C/C++ - Build - Console")
+![alt text](https://github.com/afconsult-south/dragonfly-fms/blob/master/wiki/images/console.png"C/C++ - Build - Console")
 
 #### Enable launching of previously launched application
 In the _Preferences_ menu, go to _Run/Debug_. 
+
 modify accordingly: 
-![alt text](afconsult-south/dragonfly-fms/blob/master/wiki/images/Launch.png"Run/Debug - Launching")
+![alt text](https://github.com/afconsult-south/dragonfly-fms/blob/master/wiki/images/Launch.png"Run/Debug - Launching")
