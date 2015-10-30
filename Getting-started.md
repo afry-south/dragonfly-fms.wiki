@@ -53,7 +53,7 @@ modify accordingly:
 In the _Preferences_ menu, go to _C/C++-> Code Style->Formatter_. 
 modify accordingly: 
 
-![alt text](afconsult-south/dragonfly-fms/blob/master/wiki/images/Code style formater.png"C/C++ - Code Style - TextEditor")
+![C/C++ - Code Style - TextEditor](https://github.com/afconsult-south/dragonfly-fms/blob/master/wiki/images/Code style formater.png)
 
 
 #### Build console settings
@@ -61,11 +61,11 @@ In the _Preferences_ menu, go to _C/C++->Build->Console_.
 
 modify accordingly:
  
-![alt text](https://github.com/afconsult-south/dragonfly-fms/blob/master/wiki/images/console.png"C/C++ - Build - Console")
+![C/C++ - Build - Console](https://github.com/afconsult-south/dragonfly-fms/blob/master/wiki/images/console.png)
 
 #### Enable launching of previously launched application
 In the _Preferences_ menu, go to _Run/Debug_. 
 
 modify accordingly:
  
-![alt text](https://github.com/afconsult-south/dragonfly-fms/blob/master/wiki/images/Launch.png"Run/Debug - Launching")
+![Run/Debug - Launching](https://github.com/afconsult-south/dragonfly-fms/blob/master/wiki/images/Launch.png)
