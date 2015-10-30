@@ -40,14 +40,14 @@ In the _Preferences_ menu, go to General->Workspace_
 
 modify accordingly:
  
-![General - Workspace](https://github.com/afconsult-south/dragonfly-fms/blob/master/wiki/images/workspace.png).png)
+![General - Workspace](https://github.com/afconsult-south/dragonfly-fms/blob/master/wiki/images/workspace.png)
 
 #### Editor Settings
 In the _Preferences_ menu, go to _General->Editors->Text Editors_.
 
 modify accordingly:
  
-![alt text](https://github.com/afconsult-south/dragonfly-fms/blob/master/wiki/images/Texteditor settings.png"General - Editors - TextEditor")
+![General - Editors - TextEditor](https://github.com/afconsult-south/dragonfly-fms/blob/master/wiki/images/Texteditor settings.png)
 
 #### Set code style formatter
 In the _Preferences_ menu, go to _C/C++-> Code Style->Formatter_. 
