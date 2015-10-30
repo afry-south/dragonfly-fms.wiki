@@ -22,3 +22,10 @@ The clone command for SSH is:
 The clone command for HTTPS is:
 
 `git clone https://github.com/afconsult-south/dragonfly-fms.git`
+### EGit Eclipse plug-in for Git
+
+In Eclipse, go to Help->Install new software....
+Enter http://download.eclipse.org/egit/updates in the Work with field and press enter.
+Install the Eclipse Git Team Provider plug-in
+Make sure the project is connected to the version control system by right-clicking the project in Eclipse and going to Team->Share project. If the project is already shared, all version control operations should already be visible, but if not, share the project.
+If your repository has already been cloned to the hard drive, go to File->Import->Git->Projects from Git->Next->Existing local repository and select the folder where the .git folder of your cloned repository resides.
