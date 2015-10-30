@@ -1,0 +1,1 @@
+[Mono](http://www.mono-project.com/) was tested during a limited time to evaluate if it could be run in an embedded environment for the fms project. The end result of the study was the Mono might be embedded compatible, but the safety and robustness aspect of Mono doesn't make suitable as a real time framework. For safety reason we will go for C/C++ in this project. 
