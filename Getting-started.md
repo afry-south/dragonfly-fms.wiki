@@ -7,7 +7,7 @@ This tutorial assumes that you use a Debian based Linux distribution in your com
 2. Download Eclipse 4.5 for [Linux 64bit](https://www.eclipse.org/downloads/download.php?file=/oomph/epp/mars/R1a/eclipse-inst-linux64.tar.gz) or [Linux 32bit] (  https://www.eclipse.org/downloads/download.php?file=/oomph/epp/mars/R1a/eclipse-inst-linux32.tar.gz)
 and install in suitable area. If you are uncertain, use your home folder witch is the default option.
 
-## Install git
+## Install and configure git
 
 The source code of the fms project is hosted [here](https://github.com/afconsult-south/dragonfly-fms).
 
