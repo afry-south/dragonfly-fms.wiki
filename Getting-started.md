@@ -10,9 +10,13 @@ and install in suitable area. If you are uncertain, use your home folder witch i
 ## Install git
 
 The source code of the fms project is hosted [here](https://github.com/afconsult-south/dragonfly-fms).
+
 Make sure you have git installed on on your computer. If you are new to git or are uncertain of the procedures look at this [page](https://www.howtoforge.com/tutorial/install-git-and-github-on-ubuntu-14.04/).
+
 You must either use SSH or HTTPS to clone the fms git. Visit this [page](https://gist.github.com/grawity/4392747) if you don't know witch to use. SSH might be preferable for simplicity reason, but you choose.
+
 The clone command for SSH is:
 *git clone git@github.com:afconsult-south/dragonfly-fms.git*
+
 The clone command for HTTPS is:
 *git clone https://github.com/afconsult-south/dragonfly-fms.git*
