@@ -1,1 +1,1 @@
-FMS runs on an Olimex [A13-Olinuxino-Micro board](https://www.olimex.com/Products/OLinuXino/A13/A13-OLinuXino-MICRO/open-source-hardware).
+FMS runs on an Olimex [A20-Olinuxino-Micro board](https://www.olimex.com/Products/OLinuXino/A20/A20-OLinuXino-MICRO/open-source-hardware).
