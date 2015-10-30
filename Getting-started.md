@@ -33,31 +33,30 @@ If your repository has already been cloned to the hard drive, go to `File->Impor
 
 ### Eclipse workspace
 #### Workspace configuration
-Before using your Eclipse workspace, some recommended settings for it are provided here. The settings are accessed in Eclipse by going to _Window->Preferences_. Most of the suggested settings listed in this section can also be set as project-specific settings. If you do not wish to set these settings for the entire workspace, wait until you have the project in place and edit these settings for the project only then.
+Before using your Eclipse workspace, some recommended settings for it are provided here. All settings explained here are accessed in Eclipse by going to _Window->Preferences_. Most of the suggested settings listed in this section can also be set as project-specific settings. If you do not wish to set these settings for the entire workspace, wait until you have the project in place and edit these settings as project specific.
 
 #### Set auto-save when build and text encoding
-In the _Preferences_ menu, go to _General->Workspace_
-
-* Enable automatic save when building: Check the _Save automatically before build_ box
-* Select text encoding to UTF-8: Look under _Text file encoding_ and select _Other: UTF-8_
-* Set line delimeter type to Unix: Look under _New text file line delimiter_ and select _Other: Unix_
+In the _Preferences_ menu, go to General->Workspace_
+modify accordingly: 
+![alt text](afconsult-south/dragonfly-fms/blob/master/wiki/images/workspace.png"General - Workspace")
 
 #### Editor Settings
 In the _Preferences_ menu, go to _General->Editors->Text Editors_.
-
-* Set tab width to 2
-* Uses spaces instead of tabs: Check the _Insert spaces for tabs_ box
-* Enable line numbering: Check the _Show line numbering_ box
-* Enable print margin: Check the _Show print margin_ box and set the margin to 80
+modify accordingly: 
+![alt text](afconsult-south/dragonfly-fms/blob/master/wiki/images/Texteditor settings.png"General - Editors - TextEditor")
 
 #### Set code style formatter
-In the _Preferences_ menu, go to _C/C++ General->Formatter_. Since we are using a GNU compiler, it seems appropriate to set _Active profile_ to _K&R_.
+In the _Preferences_ menu, go to _C/C++-> Code Style->Formatter_. 
+modify accordingly: 
+![alt text](afconsult-south/dragonfly-fms/blob/master/wiki/images/Code style formater.png"C/C++ - Code Style - TextEditor")
+
 
 #### Build console settings
 In the _Preferences_ menu, go to _C/C++->Build->Console_.
-
-* Check the _Always clear console before building_, _Open console when building_, _Bring console to top when building_ and _Wrap lines on the console_ boxes.
-* Increase _Limit console output_ to 5000 lines.
+modify accordingly: 
+![alt text](afconsult-south/dragonfly-fms/blob/master/wiki/images/console.png"C/C++ - Build - Console")
 
 #### Enable launching of previously launched application
-In the _Preferences_ menu, go to _Run/Debug_. Under _Launch operation_, set _Always launch previously launched application_. This makes Eclipse use the previously launched debug configuration by default.
+In the _Preferences_ menu, go to _Run/Debug_. 
+modify accordingly: 
+![alt text](afconsult-south/dragonfly-fms/blob/master/wiki/images/Launch.png"Run/Debug - Launching")
