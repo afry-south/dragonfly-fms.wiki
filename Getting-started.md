@@ -74,10 +74,10 @@ modify accordingly:
 * Download the official Debian release for A20 OLinuXino Micro 
 * Use p7zip package. If you haven't installed 7zip then type 
 `apt-get install p7zip`
-* Copy your image file in your directory and unzip it with `7za e a20-XXX_debian_Jessie_34_103_2G_release_Y.img.7z`
+* Copy your image file in your directory and unzip it with `7za e A20_OLinuxino_Micro_debian_34_90_release_10.7z`
 The output should be a new 2GB file named A20_OLinuxino_Micro_debian_34_90_release_10.img
 * Put 2,4,8 or 16 GB SD card in your card reader and type `ls /dev/mmc*`
-Then press two times <TAB> you will see your sd device like mmcblk0. Note that some of these devices can be your harddrive so make sure you know which one is your SD card before you preceed.
+Then press two times TAB you will see your sd device like mmcblk0. Note that some of these devices can be your harddrive so make sure you know which one is your SD card before you preceed.
 
 Once you know which device is your SD card like mmclbk0. Use this device in the reference for the dcfldd command. 
 
