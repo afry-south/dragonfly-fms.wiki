@@ -73,7 +73,8 @@ modify accordingly:
 ### Install Linux image
 * Get the official Debian release for A20 OLinuXino Micro here:
 *_\\afsemlmfs7.af.se\Local_work\800069 - Internal - Dragonfly Quadcopter -38671-\
-A20 Olinuxino Micro Debian-Linux Image\A20_OLinuxino_Micro_debian_34_90_release_10.7z_* 
+A20 Olinuxino Micro Debian-Linux Image\
+A20_OLinuxino_Micro_debian_34_90_release_10.7z_* 
 * Use p7zip package. If you haven't installed 7zip then type 
 `apt-get install p7zip`
 * Copy your image file in your directory and unzip it with `7za e A20_OLinuxino_Micro_debian_34_90_release_10.7z`
