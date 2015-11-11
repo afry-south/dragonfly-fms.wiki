@@ -71,9 +71,7 @@ modify accordingly:
 ![Run/Debug - Launching](https://github.com/afconsult-south/dragonfly-fms/blob/master/wiki/images/Launch.png)
 
 ### Install Linux image
-* Get the official Debian release for A20 OLinuXino Micro here:
-*_\\afsemlmfs7.af.se\Local_work\800069 - Internal - Dragonfly Quadcopter -38671-\
-A20 Olinuxino Micro Debian-Linux Image\A20_OLinuxino_Micro_debian_34_90_release_10.7z_* 
+* Download the official Debian release torrent for A20 OLinuXino Micro [here].(https://www.olimex.com/wiki/images/b/b4/A20_OLinuxino_Micro_debian_34_90_release_10.torrent) 
 * Use p7zip package. If you haven't installed 7zip then type 
 `apt-get install p7zip`
 * Copy your image file in your directory and unzip it with `7za e A20_OLinuxino_Micro_debian_34_90_release_10.7z`
