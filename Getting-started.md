@@ -82,3 +82,17 @@ Then press two times <TAB> you will see your sd device like mmcblk0. Note that s
 Once you know which device is your SD card like mmclbk0. Use this device in the reference for the dcfldd command. 
 
 `dcfldd if=A20_OLinuxino_Micro_debian_34_90_release_10.img of=/dev/mmclbk`
+
+#### Start A20 OLinuXino Micro board
+* Remove all cables from the A20 OLinuXino Micro board.
+* Insert the SD card with image file on the corresponding slot.
+* Power up the board.
+* Make sure that the red and green LEDs are powered on.
+* When the green LED is blinking, insert the micro USB cable to the board. 
+* Ping the board over USB by using `ping 192.168.2.1`
+* If sucessfull use SSH to access the image on the SD card. `ssh root@192.168.2.1`
+* When promted for password enter `olimex`
+* _Note: the serial communication over USB is very slow_
+* When we have connection with the board enable eth0 for DHPC usage. Modify /etc/networks/interfaces accordingly to enable DHPC. 
+* Change hostname to fms-olimex modyfying /etc/hostname.
+* To activate the new settings `/etc/init.d/hostname.sh start`
