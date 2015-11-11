@@ -69,3 +69,12 @@ In the _Preferences_ menu, go to _Run/Debug_.
 modify accordingly:
  
 ![Run/Debug - Launching](https://github.com/afconsult-south/dragonfly-fms/blob/master/wiki/images/Launch.png)
+
+### Install Linux image
+* Download the official Debian release for A20 OLinuXino Micro 
+* Use p7zip package. If you haven't installed 7zip then type 
+`apt-get install p7zip`
+* Copy your image file in your directory and unzip it with `7za e a20-XXX_debian_Jessie_34_103_2G_release_Y.img.7z`
+
+The output should be a new 2GB file named a20-XXX_debian_Jessie_34_103_2G_release_Y.img
+* Put 2,4,8 or 16 GB SD card in your card reader and type `ls /dev/sd`
