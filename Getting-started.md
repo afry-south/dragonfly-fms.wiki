@@ -89,8 +89,10 @@ Once you know which device is your SD card like mmclbk0. Use this device in the 
 * Insert the SD card with image file on the corresponding slot.
 * Power up the board. Make sure that the red and green LED's are powered on.
 * When the green LED is blinking, insert the micro USB cable to the board. 
-* Ping the board over USB by using `ping 192.168.2.1`
-* If successful use SSH to access the Linux image on the SD card. `ssh root@192.168.2.1`
+* Ping the board over USB by using: 
+`ping 192.168.2.1`
+* If successful use SSH to access the Linux image on the SD card using: 
+`ssh root@192.168.2.1`
 * When prompted for password enter `olimex`.
 * _Note: the serial communication over USB is very slow_
 * When connection to the board has been established, enable DHCP for eth0. Modify _/etc/networks/interfaces_ accordingly to enable DHPC. 
@@ -99,9 +101,7 @@ Once you know which device is your SD card like mmclbk0. Use this device in the 
 * First fully update your current Wheezy Debian system:
 
 `apt-get update`
-
 `apt-get upgrade`
-
 `apt-get dist-upgrade`
 
 * When ready with the above update _/etc/apt/sources.list_:
@@ -111,5 +111,4 @@ Once you know which device is your SD card like mmclbk0. Use this device in the 
 * Update thereafter the upgraded packages for Jessie:
 
 `apt-get update`
-
 `apt-get upgrade`
