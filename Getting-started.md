@@ -94,3 +94,14 @@ Once you know which device is your SD card like mmclbk0. Use this device in the 
 * When prompted for password enter `olimex`.
 * _Note: the serial communication over USB is very slow_
 * When connection to the board has been established, enable DHCP for eth0. Modify _/etc/networks/interfaces_ accordingly to enable DHPC. 
+
+#### Upgrade from Wheezy (Debian 7) to Jessie (Debian 8)
+* First fully update your current Wheezy Debian system:
+`apt-get update`
+`apt-get upgrade`
+`apt-get dist-upgrade`
+* When ready with the above update _/etc/apt/sources.list_:
+`sed -i 's/wheezy/jessie/g' /etc/apt/sources.list`
+* Update thereafter the upgraded packages for Jessie:
+`apt-get update`
+`apt-get upgrade`
