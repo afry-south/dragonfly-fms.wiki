@@ -1,5 +1,5 @@
 ## Disclaimer and prerequisites 
-This tutorial assumes that you use a Debian based Linux distribution in your computer. If you use something else you are free to amend the information of your solution to the different sections. Please update if some sections are updated or outdated, otherwise this wiki will contain disinformation and be contraproductive.
+This tutorial assumes that you use a Debian based Linux distribution in your computer. If you use something else you are free to amend the information of your solution to the different sections. Please update if some sections are updated or outdated, otherwise this wiki will contain disinformation and be counterproductive.
 
 ## Install and configure git
 
@@ -71,7 +71,7 @@ modify accordingly:
 ![Run/Debug - Launching](https://github.com/afconsult-south/dragonfly-fms/blob/master/wiki/images/Launch.png)
 
 ### Install Linux image
-* Download the official Debian release torrent for A20 OLinuXino Micro [here.](https://www.olimex.com/wiki/images/b/b4/A20_OLinuxino_Micro_debian_34_90_release_10.torrent) 
+* Download the official Debian release torrent for A20 OLinuxino Micro [here.](https://www.olimex.com/wiki/images/b/b4/A20_OLinuxino_Micro_debian_34_90_release_10.torrent) 
 * Use p7zip package. If you haven't installed 7zip then type 
 `apt-get install p7zip`
 * Copy your image file in your directory and unzip it with: 
@@ -87,12 +87,10 @@ Once you know which device is your SD card like mmclbk0. Use this device in the 
 #### Start A20 OLinuxino Micro board
 * Remove all cables from the A20 OLinuXino Micro board.
 * Insert the SD card with image file on the corresponding slot.
-* Power up the board. Make sure that the red and green LEDs are powered on.
+* Power up the board. Make sure that the red and green LED's are powered on.
 * When the green LED is blinking, insert the micro USB cable to the board. 
 * Ping the board over USB by using `ping 192.168.2.1`
-* If sucessfull use SSH to access the Linux image on the SD card. `ssh root@192.168.2.1`
-* When promted for password enter `olimex`.
+* If successful use SSH to access the Linux image on the SD card. `ssh root@192.168.2.1`
+* When prompted for password enter `olimex`.
 * _Note: the serial communication over USB is very slow_
-* When we have connection with the board enable eth0 for DHPC usage. Modify /etc/networks/interfaces accordingly to enable DHPC. 
-* Change hostname to fms-olimex modyfying /etc/hostname.
-* To activate the new settings `/etc/init.d/hostname.sh start`
+* When connection to the board has been established, enable DHCP for eth0. Modify _/etc/networks/interfaces_ accordingly to enable DHPC. 
