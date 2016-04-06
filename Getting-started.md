@@ -70,7 +70,12 @@ modify accordingly:
  
 ![Run/Debug - Launching](https://github.com/afconsult-south/dragonfly-fms/blob/master/wiki/images/Launch.png)
 
-### Install Linux image
+### The A20 Olinuxino Micro board
+A20 Olinuxino Micro, Revision E, is the hardware platform used in the Flight Control system, FMS.
+Visit the Olimex webpage here https://www.olimex.com/wiki/A20-OLinuXino-MICRO.
+Note that the hardware described is revision F and not revision E that we are using. There are some pinout differences, see below connecting FMS to FCB. 
+ 
+#### Install Linux image
 * Download the official Debian release torrent for A20 OLinuxino Micro [here.](https://www.olimex.com/wiki/images/b/b4/A20_OLinuxino_Micro_debian_34_90_release_10.torrent) 
 * Use p7zip package. If you haven't installed 7zip then type 
 `apt-get install p7zip`
@@ -100,6 +105,33 @@ Once you know which device is your SD card like mmclbk0. Use this device in the 
 * When prompted for password enter `olimex`.
 * _Note: the serial communication over USB is very slow_
 * When connection to the board has been established, enable DHCP for eth0. Modify _/etc/networks/interfaces_ accordingly to enable DHPC. 
+
+#### Connecting to the FMS-board via ethernet
+The board has been given the hostname "fms-board" on the network. Use ssh to log on to the board:
+ssh root@fms-board
+password:dragonfly
+
+#### Installing the 3G modem on the fms-board
+TP-Link ma260, 3G modem has been chosen for the project. To install on fms-board:
+- Install libusb:
+  - apt-get install libusb-1.0-dev.
+ 
+- Download and install the usbmode_switch software from www.draisberghof.com:
+  - Download usb-modeswitch-2.3.0.tar.bzz, extract, make install.
+  - Download usb-modeawitch-data.tar.bzz, extract, make install.
+
+- Download Sakis3G software from http://www.sakis3g.com. Follow the instructions to download.
+
+- Run the script modem_config.sh that configures the USB port as modem and configures the connected modem according to specifications in the script:
+  ./modem_config.sh
+
+- Check the connection: ifconfig.
+  Also check the connection to internet without the ethernet cable connected.
+
+#### Connecting FMS to FCB
+To be able to communicate between the Flight Management System, FMS, and the Flight Control Board, FCB, the UARTs of each boards must be connected.
+
+#### Connecting the charger to the FMS   
 
 #### Upgrade from Wheezy (Debian 7) to Jessie (Debian 8)
 * First fully update your current Wheezy Debian system:
