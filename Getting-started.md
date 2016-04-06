@@ -131,6 +131,7 @@ TP-Link ma260, 3G modem has been chosen for the project. To install on fms-board
 #### Connecting FMS to FCB
 To be able to communicate between the Flight Management System, FMS, and the Flight Control Board, FCB, the UARTs of each boards must be connected. When the FMS and FCB are mounted in the quadcopter the pins for TX and RX are connected via the connector board. 
 Otherwise the they should be connected according to picture below:
+
 FMS board, RX UEXT2 connector pin7(PI19) -> FCB board, TX pin PA3
 FMS board, TX UEXT2 connector pin8(PI18) -> FCB board, RX pin PA2 
 (NOTE! connector pin7/8 i revision E has been swapped(erroneously?) to pin3/4 in revision F) 
