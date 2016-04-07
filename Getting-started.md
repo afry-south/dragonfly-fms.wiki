@@ -141,7 +141,10 @@ The tool for generating the script.bin from the fex-file is called sunxi-tools a
 
 ![](https://github.com/afconsult-south/dragonfly-fms/blob/master/wiki/images/FMS-FCB.jpg)
 
-#### Connecting the charger to the FMS   
+#### Connecting the charger to the FMS 
+To communicate with the onboard battery charger it is needed to install the driver:  
+https://www.silabs.com/products/mcu/Pages/USBtoUARTBridgeVCPDrivers.aspx#linux   
+Follow the instructions in the package. The charger should be connected with a USB cable and should appear as a USB unit.
 
 #### Upgrade from Wheezy (Debian 7) to Jessie (Debian 8)
 * First fully update your current Wheezy Debian system:
